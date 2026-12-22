@@ -42,7 +42,7 @@ func ConfigValidate(c *Config) error {
 	if c.GCSBucket != "" {
 		c.GCPBucket, c.GCPBackupPrefix = parseGCSUri(c.GCSBucket)
 	}
-	
+
 	switch c.StorageType {
 	case "s3":
 		if c.S3Bucket == "" {
